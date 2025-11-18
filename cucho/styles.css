@@ -1,0 +1,30 @@
+body {
+    background-color: #000;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 20px;
+    margin: 0;
+}
+h1 { /* etiqueta */
+    font-size: 40px;
+    font-weight: bold;
+    margin: 0;
+}
+
+
+
+#cucho { /* id */
+    color: #ff0000;
+}
+
+
+.bordes-blancos { /* clase */
+    border: 1px solid #fff;
+    padding: 10px;
+    color: blue;
+}
+
+.bordes-redondeados {
+    border-radius: 48px;
+}
